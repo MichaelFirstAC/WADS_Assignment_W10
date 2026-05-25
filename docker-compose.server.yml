@@ -1,0 +1,9 @@
+services:
+  web:
+    image: michaelfirstac/nextjs-week10-app:v1
+    container_name: nextjs-week10-deployed
+    ports:
+      - "80:3000"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped

@@ -1,0 +1,26 @@
+{
+  "name": "week10-nextjs-docker-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "report:pdf": "node scripts/generate-submission-report.js"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "pdfkit": "^0.18.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "16.2.6",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+
+# Build and report artifacts
+SUBMISSION_REPORT.html
+SUBMISSION_REPORT.md
+SUBMISSION_REPORT.pdf
+evidence/
+
+# Logs and local environment files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
